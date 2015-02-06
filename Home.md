@@ -1,4 +1,1 @@
-
-(@good)  This is a good example.
-
-As (@good) illustrates, ...
+running "vagrant up" the first time totes takes half an hour on wifi.
