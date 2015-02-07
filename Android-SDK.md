@@ -6,4 +6,4 @@ after doing some heavy-handed access restriction repeals with:
 `chmod -R 0777 /home/vagrant/android-sdk-linux/` 
 
 
-`android update sdk -u` should do the trick to get you started any android version.
+`android update sdk -u` should do the trick to get you started on any (every) android version.
