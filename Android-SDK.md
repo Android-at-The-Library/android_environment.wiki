@@ -2,6 +2,7 @@ the version of android SDK on the vagrant image is a little dated (23 of 24) but
 
 
 after doing some heavy-handed access restriction repeals with:
+
 `chmod -R 0777 /home/vagrant/android-sdk-linux/` 
 
 
