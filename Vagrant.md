@@ -5,3 +5,5 @@ Feel free to use vagrant to explore other Vagrantfiles, spinning one up is as si
 vagrant init
 vagrant up
 ``` 
+
+Windows users will want something like [putty](http://www.putty.org/) to use as an SSH client.
