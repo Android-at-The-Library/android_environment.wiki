@@ -7,3 +7,8 @@ after doing some heavy-handed access restriction repeals with:
 
 
 `android update sdk -u` should do the trick to get you started on any (every) android version.
+
+except when you get an error about ~/.android debug key something, do this:
+```
+keytool -genkey -v -keystore ~/.android/debug.keystore -storepass android -alias androiddebugkey -keypass android -dname "CN=Android Debug,O=Android,C=US"
+```
