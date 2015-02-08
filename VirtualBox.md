@@ -7,8 +7,8 @@ VirtualBox is seriously the worst part about this configuration.  This page is  
 
 *in order to enable USB connectivity:
   1. terminate VirtualBox
-  2. [download](http://download.virtualbox.org/virtualbox/4.3.20/Oracle_VM_VirtualBox_Extension_Pack-4.3.20-96996.vbox-extpack]
-  3.  install the extension pack for "all supported devices" through the gui. 
+  2. [download](http://download.virtualbox.org/virtualbox/4.3.20/Oracle_VM_VirtualBox_Extension_Pack-4.3.20-96996.vbox-extpack) the extensions pack "for all supported devices"
+  3.  install the extension packthrough the gui. 
   *after this, hopefully everything works and you're done...  or you might be using windows and it's still broken
   4.  navigate in explorer to C:\Program Files\Oracle\VirtualBox\drivers\USB\filter
   5. right-click VboxUSBMon.inf -> install  
