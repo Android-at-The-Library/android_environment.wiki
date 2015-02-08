@@ -1,11 +1,16 @@
 VirtualBox is seriously the worst part about this configuration.  This page is  a collection of fixes for things that should all be default behaviors, but instead require cryptic configuration details.  Apologies in advance!
 
-* in order to enable copy-paste:
+----------------------
+
+in order to enable copy-paste:
   1. spin-down your image if necessary, and select it
   2. -> settings -> general -> advanced
   3. -> select "bidirectional" for drag'n'drop and clipboard options
 
-*in order to enable USB connectivity:
+
+--------------
+
+in order to enable USB connectivity:
   1. terminate VirtualBox
   2. [download](http://download.virtualbox.org/virtualbox/4.3.20/Oracle_VM_VirtualBox_Extension_Pack-4.3.20-96996.vbox-extpack) the extensions pack "for all supported devices"
   3.  install the extension packthrough the gui. 
