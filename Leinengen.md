@@ -1,4 +1,4 @@
-Leinengen, or Lein is a build environment for clojure programs.  Because Clojure is on the JVM, and is fully interoperable, Lein can also support the building of java programs. 
+Leinengen, or Lein is a build environment for clojure programs.  Because Clojure is on the [JVM](http://en.wikipedia.org/wiki/Java_virtual_machine), and is fully [interoperable](http://clojure.org/java_interop), Lein can also support the building of java programs. 
 
 
 For this class, we will be using lein for the package[lein-droid](https://github.com/clojure-android/lein-droid), which will allow us to build APKs and upload them to our devices.  
